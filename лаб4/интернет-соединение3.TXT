@@ -1,0 +1,36 @@
+|------------------------------------------------------------------------------------------|
+|                                      WinMTR statistics                                   |
+|                       Host              -   %  | Sent | Recv | Best | Avrg | Wrst | Last |
+|------------------------------------------------|------|------|------|------|------|------|
+|                             172.20.10.1 -    0 |  105 |  105 |    1 |    2 |    4 |    3 |
+|                   No response from host -  100 |   22 |    0 |    0 |    0 |    0 |    0 |
+|                          10.226.201.130 -    0 |  105 |  105 |   52 |   74 |  125 |   62 |
+|                           10.163.140.75 -    0 |  105 |  105 |   42 |   61 |  114 |   50 |
+|                           10.163.140.70 -    0 |  105 |  105 |   53 |   72 |  137 |   65 |
+|                          10.163.139.181 -    0 |  105 |  105 |   52 |   71 |  126 |   66 |
+|                   No response from host -  100 |   22 |    0 |    0 |    0 |    0 |    0 |
+| spb-ivc-cr2.ae2544-0.rascom.as20764.net -    0 |  105 |  105 |   41 |   62 |  121 |   56 |
+|                   No response from host -  100 |   22 |    0 |    0 |    0 |    0 |    0 |
+|          msft-decix-01-fra.ntwk.msn.net -   30 |   50 |   35 |   91 |  120 |  185 |  100 |
+|         ae22-0.icr01.fra23.ntwk.msn.net -    1 |  101 |  100 |   79 |  109 |  240 |  130 |
+|          be100.ibr01.fra23.ntwk.msn.net -   48 |   38 |   20 |  114 |  161 |  325 |  325 |
+|            be9.ibr01.ams21.ntwk.msn.net -   43 |   40 |   23 |   97 |  129 |  177 |  133 |
+|            be7.ibr01.svg20.ntwk.msn.net -    9 |   81 |   74 |   98 |  139 |  355 |  107 |
+|           be10.owr01.svg20.ntwk.msn.net -    0 |  105 |  105 |  112 |  136 |  210 |  130 |
+|         po1012.rwa03.svg20.ntwk.msn.net -    0 |  105 |  105 |  108 |  133 |  210 |  119 |
+|                   No response from host -  100 |   22 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |   22 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |   22 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |   22 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |   22 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |   22 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |   22 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |   22 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |   22 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |   22 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |   22 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |   22 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |   22 |    0 |    0 |    0 |    0 |    0 |
+|                   No response from host -  100 |   22 |    0 |    0 |    0 |    0 |    0 |
+|________________________________________________|______|______|______|______|______|______|
+   WinMTR v0.92 GPL V2 by Appnor MSP - Fully Managed Hosting & Cloud Provider
